@@ -1,1 +1,1 @@
-(c) 2016 Timothy Baker
+© 2016 Timothy Baker
